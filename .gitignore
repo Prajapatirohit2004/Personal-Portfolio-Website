@@ -1,0 +1,37 @@
+# Dependency directories
+node_modules/
+**/node_modules/
+
+# Production build directories
+dist/
+**/dist/
+
+# SQLite databases
+*.sqlite
+backend/database.sqlite
+**/*.sqlite
+
+# Environment variables
+.env
+backend/.env
+**/.env
+
+# Logs
+*.log
+logs/
+**/logs/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Editor directories and files
+.vscode/
+.idea/
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
